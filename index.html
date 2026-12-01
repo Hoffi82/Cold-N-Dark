@@ -69,7 +69,7 @@
     }catch(error){
       console.error('Clasher-Anmeldung fehlgeschlagen:',error);
       msg.className='login-msg error';
-      msg.textContent='❌ Anmeldung fehlgeschlagen. Bitte In-Game-Namen und Passwort prüfen.';
+      msg.textContent='❌ Anmeldung fehlgeschlagen: '+(error && error.message ? error.message : 'Unbekannter Fehler');
     }finally{
       submit.disabled=false;
       submit.textContent='Einloggen';
