@@ -3,10 +3,800 @@
   "clanTag": "#C89CVRCP",
   "clanInfo": {},
   "source": "ClashKing",
-  "fetchedAt": "2026-12-03T16:26:50.266Z",
+  "fetchedAt": "2026-12-04T08:13:48.605Z",
   "current": null,
-  "currentError": "CoC-Proxy: fetch failed",
+  "currentError": "HTTP 403 bei der offiziellen CoC-API.",
   "previous": [
+    {
+      "state": "warEnded",
+      "teamSize": 15,
+      "battleModifier": "none",
+      "preparationStartTime": "20261201T200145.000Z",
+      "startTime": "20261202T200144.000Z",
+      "endTime": "20261203T200144.000Z",
+      "clan": {
+        "tag": "#C89CVRCP",
+        "name": "*Cold N' Dark*",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/m_7k4EXU6OYgw1tJ8izHy5ykoHT1hlAXDbhWjlgbaKE.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/m_7k4EXU6OYgw1tJ8izHy5ykoHT1hlAXDbhWjlgbaKE.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/m_7k4EXU6OYgw1tJ8izHy5ykoHT1hlAXDbhWjlgbaKE.png"
+        },
+        "clanLevel": 27,
+        "attacks": 15,
+        "stars": 34,
+        "destructionPercentage": 81.53333333333333,
+        "members": [
+          {
+            "tag": "#29C8YYP29",
+            "name": "Vanille Waffel",
+            "townhallLevel": 18,
+            "mapPosition": 11,
+            "attacks": [
+              {
+                "attackerTag": "#29C8YYP29",
+                "defenderTag": "#9UGVJGRGL",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 24,
+                "duration": 155
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#9UGVJGRGL",
+              "defenderTag": "#29C8YYP29",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 23,
+              "duration": 107
+            }
+          },
+          {
+            "tag": "#2GUV2UYV",
+            "name": "Coc Hoffi",
+            "townhallLevel": 19,
+            "mapPosition": 3,
+            "attacks": [
+              {
+                "attackerTag": "#2GUV2UYV",
+                "defenderTag": "#LYCGPJYRL",
+                "stars": 1,
+                "destructionPercentage": 70,
+                "order": 16,
+                "duration": 114
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#2GJ0CQJQ9",
+              "defenderTag": "#2GUV2UYV",
+              "stars": 2,
+              "destructionPercentage": 99,
+              "order": 8,
+              "duration": 180
+            }
+          },
+          {
+            "tag": "#20YYG209V",
+            "name": "Tinkerbell",
+            "townhallLevel": 17,
+            "mapPosition": 18,
+            "attacks": [
+              {
+                "attackerTag": "#20YYG209V",
+                "defenderTag": "#U0GJCPC9",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 25,
+                "duration": 157
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#U0GJCPC9",
+              "defenderTag": "#20YYG209V",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 12,
+              "duration": 74
+            }
+          },
+          {
+            "tag": "#PLUGY8PPR",
+            "name": "Origin170",
+            "townhallLevel": 18,
+            "mapPosition": 15,
+            "attacks": [
+              {
+                "attackerTag": "#PLUGY8PPR",
+                "defenderTag": "#9JQRLCYRQ",
+                "stars": 2,
+                "destructionPercentage": 60,
+                "order": 7,
+                "duration": 125
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#9JQRLCYRQ",
+              "defenderTag": "#PLUGY8PPR",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 13,
+              "duration": 84
+            }
+          },
+          {
+            "tag": "#VQ28P8QJ",
+            "name": "King Olli",
+            "townhallLevel": 18,
+            "mapPosition": 13,
+            "attacks": [
+              {
+                "attackerTag": "#VQ28P8QJ",
+                "defenderTag": "#U298LGV0",
+                "stars": 2,
+                "destructionPercentage": 65,
+                "order": 2,
+                "duration": 111
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#U298LGV0",
+              "defenderTag": "#VQ28P8QJ",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 9,
+              "duration": 107
+            }
+          },
+          {
+            "tag": "#98VQCQ2PY",
+            "name": "duster",
+            "townhallLevel": 18,
+            "mapPosition": 9,
+            "attacks": [
+              {
+                "attackerTag": "#98VQCQ2PY",
+                "defenderTag": "#2GJ0CQJQ9",
+                "stars": 2,
+                "destructionPercentage": 59,
+                "order": 21,
+                "duration": 71
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#VQL8LVP8",
+              "defenderTag": "#98VQCQ2PY",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 27,
+              "duration": 175
+            }
+          },
+          {
+            "tag": "#YYYGYCJGU",
+            "name": "1Nicky43",
+            "townhallLevel": 17,
+            "mapPosition": 19,
+            "attacks": [
+              {
+                "attackerTag": "#YYYGYCJGU",
+                "defenderTag": "#QJRVQLJ28",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 28,
+                "duration": 75
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#QJRVQLJ28",
+              "defenderTag": "#YYYGYCJGU",
+              "stars": 1,
+              "destructionPercentage": 82,
+              "order": 19,
+              "duration": 101
+            }
+          },
+          {
+            "tag": "#GYC2LL2RV",
+            "name": "Kampfkeks",
+            "townhallLevel": 18,
+            "mapPosition": 8,
+            "attacks": [
+              {
+                "attackerTag": "#GYC2LL2RV",
+                "defenderTag": "#2RL2JULG0",
+                "stars": 2,
+                "destructionPercentage": 78,
+                "order": 14,
+                "duration": 180
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#LYCGPJYRL",
+              "defenderTag": "#GYC2LL2RV",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 10,
+              "duration": 144
+            }
+          },
+          {
+            "tag": "#GG2P9LY9",
+            "name": "Sebastian ||",
+            "townhallLevel": 19,
+            "mapPosition": 1,
+            "attacks": [
+              {
+                "attackerTag": "#GG2P9LY9",
+                "defenderTag": "#JJVJPY08",
+                "stars": 2,
+                "destructionPercentage": 95,
+                "order": 26,
+                "duration": 166
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#JJVJPY08",
+              "defenderTag": "#GG2P9LY9",
+              "stars": 1,
+              "destructionPercentage": 83,
+              "order": 6,
+              "duration": 144
+            }
+          },
+          {
+            "tag": "#Q8CUJLJLQ",
+            "name": "Duster 2.0",
+            "townhallLevel": 18,
+            "mapPosition": 10,
+            "attacks": [
+              {
+                "attackerTag": "#Q8CUJLJLQ",
+                "defenderTag": "#CQ9LLUG8",
+                "stars": 2,
+                "destructionPercentage": 79,
+                "order": 20,
+                "duration": 85
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#QC2LQPUUR",
+              "defenderTag": "#Q8CUJLJLQ",
+              "stars": 2,
+              "destructionPercentage": 93,
+              "order": 1,
+              "duration": 180
+            }
+          },
+          {
+            "tag": "#2RC2R8RP2",
+            "name": "Duster 1.0",
+            "townhallLevel": 19,
+            "mapPosition": 6,
+            "attacks": [
+              {
+                "attackerTag": "#2RC2R8RP2",
+                "defenderTag": "#Q2LL8VJUL",
+                "stars": 2,
+                "destructionPercentage": 63,
+                "order": 22,
+                "duration": 109
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#JJ9G8P2J",
+              "defenderTag": "#2RC2R8RP2",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 11,
+              "duration": 114
+            }
+          },
+          {
+            "tag": "#YJCJ9P898",
+            "name": "Kallchen",
+            "townhallLevel": 19,
+            "mapPosition": 5,
+            "attacks": [
+              {
+                "attackerTag": "#YJCJ9P898",
+                "defenderTag": "#JJ9G8P2J",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 29,
+                "duration": 136
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#Q2LL8VJUL",
+              "defenderTag": "#YJCJ9P898",
+              "stars": 1,
+              "destructionPercentage": 85,
+              "order": 3,
+              "duration": 133
+            }
+          },
+          {
+            "tag": "#LC2VC9RQL",
+            "name": "WiQuBr",
+            "townhallLevel": 17,
+            "mapPosition": 17,
+            "attacks": [
+              {
+                "attackerTag": "#LC2VC9RQL",
+                "defenderTag": "#QC2LQPUUR",
+                "stars": 2,
+                "destructionPercentage": 91,
+                "order": 18,
+                "duration": 142
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#CQ9LLUG8",
+              "defenderTag": "#LC2VC9RQL",
+              "stars": 2,
+              "destructionPercentage": 71,
+              "order": 17,
+              "duration": 129
+            }
+          },
+          {
+            "tag": "#8PYPC99QP",
+            "name": "Kalle",
+            "townhallLevel": 19,
+            "mapPosition": 7,
+            "attacks": [
+              {
+                "attackerTag": "#8PYPC99QP",
+                "defenderTag": "#28PGYRRR",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 30,
+                "duration": 169
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#28PGYRRR",
+              "defenderTag": "#8PYPC99QP",
+              "stars": 2,
+              "destructionPercentage": 58,
+              "order": 4,
+              "duration": 65
+            }
+          },
+          {
+            "tag": "#QVP2PGR22",
+            "name": "CoC-CR",
+            "townhallLevel": 19,
+            "mapPosition": 4,
+            "attacks": [
+              {
+                "attackerTag": "#QVP2PGR22",
+                "defenderTag": "#VQL8LVP8",
+                "stars": 2,
+                "destructionPercentage": 63,
+                "order": 15,
+                "duration": 73
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#2RL2JULG0",
+              "defenderTag": "#QVP2PGR22",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 5,
+              "duration": 113
+            }
+          }
+        ]
+      },
+      "opponent": {
+        "tag": "#22RPLQPQY",
+        "name": "+۸۱",
+        "badgeUrls": {
+          "small": "https://api-assets.clashofclans.com/badges/70/wAfE4K2AXYv4arnHkYW5fJp9yjVnuTozGbnCgr6cnIY.png",
+          "large": "https://api-assets.clashofclans.com/badges/512/wAfE4K2AXYv4arnHkYW5fJp9yjVnuTozGbnCgr6cnIY.png",
+          "medium": "https://api-assets.clashofclans.com/badges/200/wAfE4K2AXYv4arnHkYW5fJp9yjVnuTozGbnCgr6cnIY.png"
+        },
+        "clanLevel": 27,
+        "attacks": 15,
+        "stars": 35,
+        "destructionPercentage": 91.4,
+        "members": [
+          {
+            "tag": "#28PGYRRR",
+            "name": "shayan44",
+            "townhallLevel": 19,
+            "mapPosition": 6,
+            "attacks": [
+              {
+                "attackerTag": "#28PGYRRR",
+                "defenderTag": "#8PYPC99QP",
+                "stars": 2,
+                "destructionPercentage": 58,
+                "order": 4,
+                "duration": 65
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#8PYPC99QP",
+              "defenderTag": "#28PGYRRR",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 30,
+              "duration": 169
+            }
+          },
+          {
+            "tag": "#LYCGPJYRL",
+            "name": "شکارچی اژدها",
+            "townhallLevel": 19,
+            "mapPosition": 2,
+            "attacks": [
+              {
+                "attackerTag": "#LYCGPJYRL",
+                "defenderTag": "#GYC2LL2RV",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 10,
+                "duration": 144
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#2GUV2UYV",
+              "defenderTag": "#LYCGPJYRL",
+              "stars": 1,
+              "destructionPercentage": 70,
+              "order": 16,
+              "duration": 114
+            }
+          },
+          {
+            "tag": "#Q2LL8VJUL",
+            "name": "طوفان",
+            "townhallLevel": 19,
+            "mapPosition": 5,
+            "attacks": [
+              {
+                "attackerTag": "#Q2LL8VJUL",
+                "defenderTag": "#YJCJ9P898",
+                "stars": 1,
+                "destructionPercentage": 85,
+                "order": 3,
+                "duration": 133
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#2RC2R8RP2",
+              "defenderTag": "#Q2LL8VJUL",
+              "stars": 2,
+              "destructionPercentage": 63,
+              "order": 22,
+              "duration": 109
+            }
+          },
+          {
+            "tag": "#QJRVQLJ28",
+            "name": "IBRAHIM KING",
+            "townhallLevel": 18,
+            "mapPosition": 19,
+            "attacks": [
+              {
+                "attackerTag": "#QJRVQLJ28",
+                "defenderTag": "#YYYGYCJGU",
+                "stars": 1,
+                "destructionPercentage": 82,
+                "order": 19,
+                "duration": 101
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#YYYGYCJGU",
+              "defenderTag": "#QJRVQLJ28",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 28,
+              "duration": 75
+            }
+          },
+          {
+            "tag": "#9UGVJGRGL",
+            "name": "amircr7",
+            "townhallLevel": 19,
+            "mapPosition": 11,
+            "attacks": [
+              {
+                "attackerTag": "#9UGVJGRGL",
+                "defenderTag": "#29C8YYP29",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 23,
+                "duration": 107
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#29C8YYP29",
+              "defenderTag": "#9UGVJGRGL",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 24,
+              "duration": 155
+            }
+          },
+          {
+            "tag": "#VQL8LVP8",
+            "name": "¥§ FARSHAD §¥",
+            "townhallLevel": 19,
+            "mapPosition": 3,
+            "attacks": [
+              {
+                "attackerTag": "#VQL8LVP8",
+                "defenderTag": "#98VQCQ2PY",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 27,
+                "duration": 175
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#QVP2PGR22",
+              "defenderTag": "#VQL8LVP8",
+              "stars": 2,
+              "destructionPercentage": 63,
+              "order": 15,
+              "duration": 73
+            }
+          },
+          {
+            "tag": "#U298LGV0",
+            "name": "ＭƎＨＲＡＮ",
+            "townhallLevel": 18,
+            "mapPosition": 12,
+            "attacks": [
+              {
+                "attackerTag": "#U298LGV0",
+                "defenderTag": "#VQ28P8QJ",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 9,
+                "duration": 107
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#VQ28P8QJ",
+              "defenderTag": "#U298LGV0",
+              "stars": 2,
+              "destructionPercentage": 65,
+              "order": 2,
+              "duration": 111
+            }
+          },
+          {
+            "tag": "#2RL2JULG0",
+            "name": "ARSHIYA.AA",
+            "townhallLevel": 19,
+            "mapPosition": 7,
+            "attacks": [
+              {
+                "attackerTag": "#2RL2JULG0",
+                "defenderTag": "#QVP2PGR22",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 5,
+                "duration": 113
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#GYC2LL2RV",
+              "defenderTag": "#2RL2JULG0",
+              "stars": 2,
+              "destructionPercentage": 78,
+              "order": 14,
+              "duration": 180
+            }
+          },
+          {
+            "tag": "#QC2LQPUUR",
+            "name": "Anavid",
+            "townhallLevel": 18,
+            "mapPosition": 15,
+            "attacks": [
+              {
+                "attackerTag": "#QC2LQPUUR",
+                "defenderTag": "#Q8CUJLJLQ",
+                "stars": 2,
+                "destructionPercentage": 93,
+                "order": 1,
+                "duration": 180
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#LC2VC9RQL",
+              "defenderTag": "#QC2LQPUUR",
+              "stars": 2,
+              "destructionPercentage": 91,
+              "order": 18,
+              "duration": 142
+            }
+          },
+          {
+            "tag": "#CQ9LLUG8",
+            "name": "Scorpion King",
+            "townhallLevel": 19,
+            "mapPosition": 10,
+            "attacks": [
+              {
+                "attackerTag": "#CQ9LLUG8",
+                "defenderTag": "#LC2VC9RQL",
+                "stars": 2,
+                "destructionPercentage": 71,
+                "order": 17,
+                "duration": 129
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#Q8CUJLJLQ",
+              "defenderTag": "#CQ9LLUG8",
+              "stars": 2,
+              "destructionPercentage": 79,
+              "order": 20,
+              "duration": 85
+            }
+          },
+          {
+            "tag": "#U0GJCPC9",
+            "name": "EMINEM",
+            "townhallLevel": 18,
+            "mapPosition": 16,
+            "attacks": [
+              {
+                "attackerTag": "#U0GJCPC9",
+                "defenderTag": "#20YYG209V",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 12,
+                "duration": 74
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#20YYG209V",
+              "defenderTag": "#U0GJCPC9",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 25,
+              "duration": 157
+            }
+          },
+          {
+            "tag": "#JJVJPY08",
+            "name": "heshmat",
+            "townhallLevel": 19,
+            "mapPosition": 1,
+            "attacks": [
+              {
+                "attackerTag": "#JJVJPY08",
+                "defenderTag": "#GG2P9LY9",
+                "stars": 1,
+                "destructionPercentage": 83,
+                "order": 6,
+                "duration": 144
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#GG2P9LY9",
+              "defenderTag": "#JJVJPY08",
+              "stars": 2,
+              "destructionPercentage": 95,
+              "order": 26,
+              "duration": 166
+            }
+          },
+          {
+            "tag": "#JJ9G8P2J",
+            "name": "⭐️⭐️HO3ein⭐️⭐️",
+            "townhallLevel": 19,
+            "mapPosition": 4,
+            "attacks": [
+              {
+                "attackerTag": "#JJ9G8P2J",
+                "defenderTag": "#2RC2R8RP2",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 11,
+                "duration": 114
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#YJCJ9P898",
+              "defenderTag": "#JJ9G8P2J",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 29,
+              "duration": 136
+            }
+          },
+          {
+            "tag": "#9JQRLCYRQ",
+            "name": "the originals",
+            "townhallLevel": 18,
+            "mapPosition": 14,
+            "attacks": [
+              {
+                "attackerTag": "#9JQRLCYRQ",
+                "defenderTag": "#PLUGY8PPR",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 13,
+                "duration": 84
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#PLUGY8PPR",
+              "defenderTag": "#9JQRLCYRQ",
+              "stars": 2,
+              "destructionPercentage": 60,
+              "order": 7,
+              "duration": 125
+            }
+          },
+          {
+            "tag": "#2GJ0CQJQ9",
+            "name": "mostafa khan",
+            "townhallLevel": 19,
+            "mapPosition": 9,
+            "attacks": [
+              {
+                "attackerTag": "#2GJ0CQJQ9",
+                "defenderTag": "#2GUV2UYV",
+                "stars": 2,
+                "destructionPercentage": 99,
+                "order": 8,
+                "duration": 180
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#98VQCQ2PY",
+              "defenderTag": "#2GJ0CQJQ9",
+              "stars": 2,
+              "destructionPercentage": 59,
+              "order": 21,
+              "duration": 71
+            }
+          }
+        ]
+      },
+      "warStartTime": "20261202T200144.000Z",
+      "tag": "#8RPCYCUC0"
+    },
     {
       "state": "warEnded",
       "teamSize": 15,
@@ -19942,1546 +20732,6 @@
       },
       "warStartTime": "20261103T203734.000Z",
       "tag": "#8YVCCL0CJ"
-    },
-    {
-      "state": "warEnded",
-      "teamSize": 30,
-      "battleModifier": "none",
-      "preparationStartTime": "20261101T203730.000Z",
-      "startTime": "20261102T203728.000Z",
-      "endTime": "20261103T203728.000Z",
-      "clan": {
-        "tag": "#C89CVRCP",
-        "name": "*Cold N' Dark*",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/eQHof8mVHIsLl-COHhnQReVQk3XcDHddJi2W-z3tiiM.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/eQHof8mVHIsLl-COHhnQReVQk3XcDHddJi2W-z3tiiM.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/eQHof8mVHIsLl-COHhnQReVQk3XcDHddJi2W-z3tiiM.png"
-        },
-        "clanLevel": 26,
-        "attacks": 30,
-        "stars": 66,
-        "destructionPercentage": 86.53333333333333,
-        "members": [
-          {
-            "tag": "#280800JJV",
-            "name": "Tim",
-            "townhallLevel": 17,
-            "mapPosition": 20,
-            "attacks": [
-              {
-                "attackerTag": "#280800JJV",
-                "defenderTag": "#LUUCRGP8Y",
-                "stars": 1,
-                "destructionPercentage": 67,
-                "order": 17,
-                "duration": 100
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#LUUCRGP8Y",
-              "defenderTag": "#280800JJV",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 18,
-              "duration": 137
-            }
-          },
-          {
-            "tag": "#LY9CLUCV2",
-            "name": "Route66",
-            "townhallLevel": 17,
-            "mapPosition": 24,
-            "attacks": [
-              {
-                "attackerTag": "#LY9CLUCV2",
-                "defenderTag": "#GR22G9JYV",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 38,
-                "duration": 114
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#GR22G9JYV",
-              "defenderTag": "#LY9CLUCV2",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 30,
-              "duration": 156
-            }
-          },
-          {
-            "tag": "#29C8YYP29",
-            "name": "Vanille Waffel",
-            "townhallLevel": 18,
-            "mapPosition": 10,
-            "attacks": [
-              {
-                "attackerTag": "#29C8YYP29",
-                "defenderTag": "#QCYLCQJV8",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 1,
-                "duration": 110
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#V2Y00G0J",
-              "defenderTag": "#29C8YYP29",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 60,
-              "duration": 111
-            }
-          },
-          {
-            "tag": "#2GUV2UYV",
-            "name": "Coc Hoffi",
-            "townhallLevel": 18,
-            "mapPosition": 4,
-            "attacks": [
-              {
-                "attackerTag": "#2GUV2UYV",
-                "defenderTag": "#8288QGRYG",
-                "stars": 2,
-                "destructionPercentage": 98,
-                "order": 33,
-                "duration": 126
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#980LJY89P",
-              "defenderTag": "#2GUV2UYV",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 15,
-              "duration": 150
-            }
-          },
-          {
-            "tag": "#QCUGLUQ9L",
-            "name": "Kallee",
-            "townhallLevel": 17,
-            "mapPosition": 23,
-            "attacks": [
-              {
-                "attackerTag": "#QCUGLUQ9L",
-                "defenderTag": "#Q8CL8RGYJ",
-                "stars": 1,
-                "destructionPercentage": 97,
-                "order": 54,
-                "duration": 177
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#Q8CL8RGYJ",
-              "defenderTag": "#QCUGLUQ9L",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 23,
-              "duration": 116
-            }
-          },
-          {
-            "tag": "#2VCC9QLLR",
-            "name": "Rocky",
-            "townhallLevel": 18,
-            "mapPosition": 14,
-            "attacks": [
-              {
-                "attackerTag": "#2VCC9QLLR",
-                "defenderTag": "#YVLGCVLQ9",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 45,
-                "duration": 101
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#YVLGCVLQ9",
-              "defenderTag": "#2VCC9QLLR",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 19,
-              "duration": 172
-            }
-          },
-          {
-            "tag": "#20YYG209V",
-            "name": "Tinkerbell",
-            "townhallLevel": 17,
-            "mapPosition": 26,
-            "attacks": [
-              {
-                "attackerTag": "#20YYG209V",
-                "defenderTag": "#2P9RPJ8R9",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 3,
-                "duration": 78
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#2P9RPJ8R9",
-              "defenderTag": "#20YYG209V",
-              "stars": 2,
-              "destructionPercentage": 99,
-              "order": 32,
-              "duration": 180
-            }
-          },
-          {
-            "tag": "#PLUGY8PPR",
-            "name": "Origin170",
-            "townhallLevel": 17,
-            "mapPosition": 29,
-            "attacks": [
-              {
-                "attackerTag": "#PLUGY8PPR",
-                "defenderTag": "#PVP20020Y",
-                "stars": 2,
-                "destructionPercentage": 75,
-                "order": 35,
-                "duration": 144
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#9YJ2R080V",
-              "defenderTag": "#PLUGY8PPR",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 56,
-              "duration": 110
-            }
-          },
-          {
-            "tag": "#VQ28P8QJ",
-            "name": "King Olli",
-            "townhallLevel": 18,
-            "mapPosition": 11,
-            "attacks": [
-              {
-                "attackerTag": "#VQ28P8QJ",
-                "defenderTag": "#LG80G0PPL",
-                "stars": 2,
-                "destructionPercentage": 96,
-                "order": 11,
-                "duration": 157
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#LG80G0PPL",
-              "defenderTag": "#VQ28P8QJ",
-              "stars": 2,
-              "destructionPercentage": 84,
-              "order": 13,
-              "duration": 134
-            }
-          },
-          {
-            "tag": "#PJLGRYVGC",
-            "name": "Duster 3.0",
-            "townhallLevel": 18,
-            "mapPosition": 19,
-            "attacks": [
-              {
-                "attackerTag": "#PJLGRYVGC",
-                "defenderTag": "#LQV2GUVRR",
-                "stars": 2,
-                "destructionPercentage": 74,
-                "order": 8,
-                "duration": 114
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#LQV2GUVRR",
-              "defenderTag": "#PJLGRYVGC",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 21,
-              "duration": 115
-            }
-          },
-          {
-            "tag": "#98VQCQ2PY",
-            "name": "duster",
-            "townhallLevel": 18,
-            "mapPosition": 2,
-            "attacks": [
-              {
-                "attackerTag": "#98VQCQ2PY",
-                "defenderTag": "#QCL8CQUG0",
-                "stars": 2,
-                "destructionPercentage": 56,
-                "order": 6,
-                "duration": 71
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#2PLR0PGV9",
-              "defenderTag": "#98VQCQ2PY",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 16,
-              "duration": 149
-            }
-          },
-          {
-            "tag": "#YYYGYCJGU",
-            "name": "1Nicky43",
-            "townhallLevel": 17,
-            "mapPosition": 36,
-            "attacks": [
-              {
-                "attackerTag": "#YYYGYCJGU",
-                "defenderTag": "#J2PPU9QP",
-                "stars": 2,
-                "destructionPercentage": 74,
-                "order": 29,
-                "duration": 162
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#J2PPU9QP",
-              "defenderTag": "#YYYGYCJGU",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 2,
-              "duration": 117
-            }
-          },
-          {
-            "tag": "#G202VGG20",
-            "name": "Düster 4.0",
-            "townhallLevel": 18,
-            "mapPosition": 12,
-            "attacks": [
-              {
-                "attackerTag": "#G202VGG20",
-                "defenderTag": "#8P92ULRG9",
-                "stars": 2,
-                "destructionPercentage": 82,
-                "order": 9,
-                "duration": 113
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#8P92ULRG9",
-              "defenderTag": "#G202VGG20",
-              "stars": 1,
-              "destructionPercentage": 73,
-              "order": 14,
-              "duration": 111
-            }
-          },
-          {
-            "tag": "#GYC2LL2RV",
-            "name": "Kampfkeks",
-            "townhallLevel": 18,
-            "mapPosition": 6,
-            "attacks": [
-              {
-                "attackerTag": "#GYC2LL2RV",
-                "defenderTag": "#QRRR2JRC",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 50,
-                "duration": 142
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#2JYC20P2V",
-              "defenderTag": "#GYC2LL2RV",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 7,
-              "duration": 166
-            }
-          },
-          {
-            "tag": "#GG2P9LY9",
-            "name": "Sebastian ||",
-            "townhallLevel": 18,
-            "mapPosition": 1,
-            "attacks": [
-              {
-                "attackerTag": "#GG2P9LY9",
-                "defenderTag": "#V2Y00G0J",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 37,
-                "duration": 162
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#QCL8CQUG0",
-              "defenderTag": "#GG2P9LY9",
-              "stars": 1,
-              "destructionPercentage": 98,
-              "order": 4,
-              "duration": 180
-            }
-          },
-          {
-            "tag": "#8Y8QLVLVQ",
-            "name": "BlackDragon",
-            "townhallLevel": 18,
-            "mapPosition": 18,
-            "attacks": [
-              {
-                "attackerTag": "#8Y8QLVLVQ",
-                "defenderTag": "#YL8RLGYUU",
-                "stars": 2,
-                "destructionPercentage": 77,
-                "order": 41,
-                "duration": 149
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#QRRR2JRC",
-              "defenderTag": "#8Y8QLVLVQ",
-              "stars": 1,
-              "destructionPercentage": 87,
-              "order": 31,
-              "duration": 180
-            }
-          },
-          {
-            "tag": "#LCC92LYG",
-            "name": "Rhodos",
-            "townhallLevel": 18,
-            "mapPosition": 15,
-            "attacks": [
-              {
-                "attackerTag": "#LCC92LYG",
-                "defenderTag": "#2PLR0PGV9",
-                "stars": 2,
-                "destructionPercentage": 82,
-                "order": 44,
-                "duration": 126
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#8YCRU2C8C",
-              "defenderTag": "#LCC92LYG",
-              "stars": 1,
-              "destructionPercentage": 89,
-              "order": 51,
-              "duration": 180
-            }
-          },
-          {
-            "tag": "#Q8CUJLJLQ",
-            "name": "Duster 2.0",
-            "townhallLevel": 18,
-            "mapPosition": 9,
-            "attacks": [
-              {
-                "attackerTag": "#Q8CUJLJLQ",
-                "defenderTag": "#Y089CUURL",
-                "stars": 2,
-                "destructionPercentage": 66,
-                "order": 10,
-                "duration": 91
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#Y089CUURL",
-              "defenderTag": "#Q8CUJLJLQ",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 58,
-              "duration": 157
-            }
-          },
-          {
-            "tag": "#CQG8GQVQ",
-            "name": "COC Hoffi 5.0",
-            "townhallLevel": 17,
-            "mapPosition": 25,
-            "attacks": [
-              {
-                "attackerTag": "#CQG8GQVQ",
-                "defenderTag": "#YJJRLVJG0",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 36,
-                "duration": 86
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#YJJRLVJG0",
-              "defenderTag": "#CQG8GQVQ",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 22,
-              "duration": 159
-            }
-          },
-          {
-            "tag": "#YUUVVVVVR",
-            "name": "SilverStar",
-            "townhallLevel": 18,
-            "mapPosition": 13,
-            "attacks": [
-              {
-                "attackerTag": "#YUUVVVVVR",
-                "defenderTag": "#JJ08RRY0",
-                "stars": 2,
-                "destructionPercentage": 74,
-                "order": 46,
-                "duration": 115
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#JJ08RRY0",
-              "defenderTag": "#YUUVVVVVR",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 57,
-              "duration": 123
-            }
-          },
-          {
-            "tag": "#2RC2R8RP2",
-            "name": "Duster 1.0",
-            "townhallLevel": 18,
-            "mapPosition": 3,
-            "attacks": [
-              {
-                "attackerTag": "#2RC2R8RP2",
-                "defenderTag": "#808L8G0QV",
-                "stars": 1,
-                "destructionPercentage": 60,
-                "order": 12,
-                "duration": 83
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#808L8G0QV",
-              "defenderTag": "#2RC2R8RP2",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 5,
-              "duration": 104
-            }
-          },
-          {
-            "tag": "#Y9YP8QJL",
-            "name": "Coc Hoffi 6.0",
-            "townhallLevel": 17,
-            "mapPosition": 22,
-            "attacks": [
-              {
-                "attackerTag": "#Y9YP8QJL",
-                "defenderTag": "#LJCCC2PGG",
-                "stars": 2,
-                "destructionPercentage": 82,
-                "order": 39,
-                "duration": 123
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#LJCCC2PGG",
-              "defenderTag": "#Y9YP8QJL",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 24,
-              "duration": 153
-            }
-          },
-          {
-            "tag": "#YJCJ9P898",
-            "name": "Kallchen",
-            "townhallLevel": 18,
-            "mapPosition": 5,
-            "attacks": [
-              {
-                "attackerTag": "#YJCJ9P898",
-                "defenderTag": "#L2CPCU8VP",
-                "stars": 1,
-                "destructionPercentage": 92,
-                "order": 55,
-                "duration": 133
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#8288QGRYG",
-              "defenderTag": "#YJCJ9P898",
-              "stars": 2,
-              "destructionPercentage": 61,
-              "order": 47,
-              "duration": 103
-            }
-          },
-          {
-            "tag": "#LC2VC9RQL",
-            "name": "WiQuBr",
-            "townhallLevel": 17,
-            "mapPosition": 27,
-            "attacks": [
-              {
-                "attackerTag": "#LC2VC9RQL",
-                "defenderTag": "#8YCRU2C8C",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 48,
-                "duration": 129
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#PVP20020Y",
-              "defenderTag": "#LC2VC9RQL",
-              "stars": 1,
-              "destructionPercentage": 76,
-              "order": 27,
-              "duration": 162
-            }
-          },
-          {
-            "tag": "#QPRUYRJ2L",
-            "name": "The Next Level",
-            "townhallLevel": 18,
-            "mapPosition": 17,
-            "attacks": [
-              {
-                "attackerTag": "#QPRUYRJ2L",
-                "defenderTag": "#LVC9VYLLP",
-                "stars": 2,
-                "destructionPercentage": 92,
-                "order": 42,
-                "duration": 142
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#LVC9VYLLP",
-              "defenderTag": "#QPRUYRJ2L",
-              "stars": 2,
-              "destructionPercentage": 94,
-              "order": 20,
-              "duration": 180
-            }
-          },
-          {
-            "tag": "#8PYPC99QP",
-            "name": "Kalle",
-            "townhallLevel": 18,
-            "mapPosition": 7,
-            "attacks": [
-              {
-                "attackerTag": "#8PYPC99QP",
-                "defenderTag": "#980LJY89P",
-                "stars": 1,
-                "destructionPercentage": 66,
-                "order": 52,
-                "duration": 111
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#L2CPCU8VP",
-              "defenderTag": "#8PYPC99QP",
-              "stars": 1,
-              "destructionPercentage": 65,
-              "order": 49,
-              "duration": 131
-            }
-          },
-          {
-            "tag": "#P9GQV9GV",
-            "name": "COC Hoffi 3.0",
-            "townhallLevel": 17,
-            "mapPosition": 21,
-            "attacks": [
-              {
-                "attackerTag": "#P9GQV9GV",
-                "defenderTag": "#8VCGUJQV2",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 40,
-                "duration": 125
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#8VCGUJQV2",
-              "defenderTag": "#P9GQV9GV",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 26,
-              "duration": 146
-            }
-          },
-          {
-            "tag": "#QVP2PGR22",
-            "name": "CoC-CR",
-            "townhallLevel": 18,
-            "mapPosition": 8,
-            "attacks": [
-              {
-                "attackerTag": "#QVP2PGR22",
-                "defenderTag": "#2JYC20P2V",
-                "stars": 2,
-                "destructionPercentage": 86,
-                "order": 28,
-                "duration": 98
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#YL8RLGYUU",
-              "defenderTag": "#QVP2PGR22",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 25,
-              "duration": 118
-            }
-          },
-          {
-            "tag": "#2U88UQRQG",
-            "name": "Coc Hoffi 9.0",
-            "townhallLevel": 17,
-            "mapPosition": 28,
-            "attacks": [
-              {
-                "attackerTag": "#2U88UQRQG",
-                "defenderTag": "#2JRLRYVGR",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 34,
-                "duration": 107
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#2JRLRYVGR",
-              "defenderTag": "#2U88UQRQG",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 53,
-              "duration": 154
-            }
-          },
-          {
-            "tag": "#YRV00V8V8",
-            "name": "Moskito",
-            "townhallLevel": 18,
-            "mapPosition": 16,
-            "attacks": [
-              {
-                "attackerTag": "#YRV00V8V8",
-                "defenderTag": "#9YJ2R080V",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 43,
-                "duration": 117
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#QCYLCQJV8",
-              "defenderTag": "#YRV00V8V8",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 59,
-              "duration": 156
-            }
-          }
-        ]
-      },
-      "opponent": {
-        "tag": "#PUL2JUU2",
-        "name": "باندعقرب",
-        "badgeUrls": {
-          "small": "https://api-assets.clashofclans.com/badges/70/5dOTPxKANcaLhOTjhiINJHG6XosFHJjSV9mNctVntgE.png",
-          "large": "https://api-assets.clashofclans.com/badges/512/5dOTPxKANcaLhOTjhiINJHG6XosFHJjSV9mNctVntgE.png",
-          "medium": "https://api-assets.clashofclans.com/badges/200/5dOTPxKANcaLhOTjhiINJHG6XosFHJjSV9mNctVntgE.png"
-        },
-        "clanLevel": 25,
-        "attacks": 30,
-        "stars": 74,
-        "destructionPercentage": 94.2,
-        "members": [
-          {
-            "tag": "#9YJ2R080V",
-            "name": "آق مسعود",
-            "townhallLevel": 17,
-            "mapPosition": 17,
-            "attacks": [
-              {
-                "attackerTag": "#9YJ2R080V",
-                "defenderTag": "#PLUGY8PPR",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 56,
-                "duration": 110
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#YRV00V8V8",
-              "defenderTag": "#9YJ2R080V",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 43,
-              "duration": 117
-            }
-          },
-          {
-            "tag": "#YVLGCVLQ9",
-            "name": "(Mr.babak)!!",
-            "townhallLevel": 17,
-            "mapPosition": 15,
-            "attacks": [
-              {
-                "attackerTag": "#YVLGCVLQ9",
-                "defenderTag": "#2VCC9QLLR",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 19,
-                "duration": 172
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#2VCC9QLLR",
-              "defenderTag": "#YVLGCVLQ9",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 45,
-              "duration": 101
-            }
-          },
-          {
-            "tag": "#8P92ULRG9",
-            "name": "reza96",
-            "townhallLevel": 17,
-            "mapPosition": 13,
-            "attacks": [
-              {
-                "attackerTag": "#8P92ULRG9",
-                "defenderTag": "#G202VGG20",
-                "stars": 1,
-                "destructionPercentage": 73,
-                "order": 14,
-                "duration": 111
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#G202VGG20",
-              "defenderTag": "#8P92ULRG9",
-              "stars": 2,
-              "destructionPercentage": 82,
-              "order": 9,
-              "duration": 113
-            }
-          },
-          {
-            "tag": "#YL8RLGYUU",
-            "name": "شایان",
-            "townhallLevel": 18,
-            "mapPosition": 19,
-            "attacks": [
-              {
-                "attackerTag": "#YL8RLGYUU",
-                "defenderTag": "#QVP2PGR22",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 25,
-                "duration": 118
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#8Y8QLVLVQ",
-              "defenderTag": "#YL8RLGYUU",
-              "stars": 2,
-              "destructionPercentage": 77,
-              "order": 41,
-              "duration": 149
-            }
-          },
-          {
-            "tag": "#Q8CL8RGYJ",
-            "name": "Alireza",
-            "townhallLevel": 17,
-            "mapPosition": 25,
-            "attacks": [
-              {
-                "attackerTag": "#Q8CL8RGYJ",
-                "defenderTag": "#QCUGLUQ9L",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 23,
-                "duration": 116
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#QCUGLUQ9L",
-              "defenderTag": "#Q8CL8RGYJ",
-              "stars": 1,
-              "destructionPercentage": 97,
-              "order": 54,
-              "duration": 177
-            }
-          },
-          {
-            "tag": "#808L8G0QV",
-            "name": "★★★Mohammad★★★",
-            "townhallLevel": 18,
-            "mapPosition": 3,
-            "attacks": [
-              {
-                "attackerTag": "#808L8G0QV",
-                "defenderTag": "#2RC2R8RP2",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 5,
-                "duration": 104
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#2RC2R8RP2",
-              "defenderTag": "#808L8G0QV",
-              "stars": 1,
-              "destructionPercentage": 60,
-              "order": 12,
-              "duration": 83
-            }
-          },
-          {
-            "tag": "#2JRLRYVGR",
-            "name": "Goold•-•BOYS",
-            "townhallLevel": 16,
-            "mapPosition": 35,
-            "attacks": [
-              {
-                "attackerTag": "#2JRLRYVGR",
-                "defenderTag": "#2U88UQRQG",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 53,
-                "duration": 154
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#2U88UQRQG",
-              "defenderTag": "#2JRLRYVGR",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 34,
-              "duration": 107
-            }
-          },
-          {
-            "tag": "#QCYLCQJV8",
-            "name": "javad♤♡◇♧",
-            "townhallLevel": 18,
-            "mapPosition": 10,
-            "attacks": [
-              {
-                "attackerTag": "#QCYLCQJV8",
-                "defenderTag": "#YRV00V8V8",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 59,
-                "duration": 156
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#29C8YYP29",
-              "defenderTag": "#QCYLCQJV8",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 1,
-              "duration": 110
-            }
-          },
-          {
-            "tag": "#QCL8CQUG0",
-            "name": "maryam",
-            "townhallLevel": 18,
-            "mapPosition": 2,
-            "attacks": [
-              {
-                "attackerTag": "#QCL8CQUG0",
-                "defenderTag": "#GG2P9LY9",
-                "stars": 1,
-                "destructionPercentage": 98,
-                "order": 4,
-                "duration": 180
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#98VQCQ2PY",
-              "defenderTag": "#QCL8CQUG0",
-              "stars": 2,
-              "destructionPercentage": 56,
-              "order": 6,
-              "duration": 71
-            }
-          },
-          {
-            "tag": "#QRRR2JRC",
-            "name": "PerSiaN CHeetaH",
-            "townhallLevel": 18,
-            "mapPosition": 6,
-            "attacks": [
-              {
-                "attackerTag": "#QRRR2JRC",
-                "defenderTag": "#8Y8QLVLVQ",
-                "stars": 1,
-                "destructionPercentage": 87,
-                "order": 31,
-                "duration": 180
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#GYC2LL2RV",
-              "defenderTag": "#QRRR2JRC",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 50,
-              "duration": 142
-            }
-          },
-          {
-            "tag": "#2P9RPJ8R9",
-            "name": "Rohula_md",
-            "townhallLevel": 17,
-            "mapPosition": 28,
-            "attacks": [
-              {
-                "attackerTag": "#2P9RPJ8R9",
-                "defenderTag": "#20YYG209V",
-                "stars": 2,
-                "destructionPercentage": 99,
-                "order": 32,
-                "duration": 180
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#20YYG209V",
-              "defenderTag": "#2P9RPJ8R9",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 3,
-              "duration": 78
-            }
-          },
-          {
-            "tag": "#2PLR0PGV9",
-            "name": "نازنین زهرا",
-            "townhallLevel": 18,
-            "mapPosition": 16,
-            "attacks": [
-              {
-                "attackerTag": "#2PLR0PGV9",
-                "defenderTag": "#98VQCQ2PY",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 16,
-                "duration": 149
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#LCC92LYG",
-              "defenderTag": "#2PLR0PGV9",
-              "stars": 2,
-              "destructionPercentage": 82,
-              "order": 44,
-              "duration": 126
-            }
-          },
-          {
-            "tag": "#2JYC20P2V",
-            "name": "ali.s",
-            "townhallLevel": 18,
-            "mapPosition": 8,
-            "attacks": [
-              {
-                "attackerTag": "#2JYC20P2V",
-                "defenderTag": "#GYC2LL2RV",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 7,
-                "duration": 166
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#QVP2PGR22",
-              "defenderTag": "#2JYC20P2V",
-              "stars": 2,
-              "destructionPercentage": 86,
-              "order": 28,
-              "duration": 98
-            }
-          },
-          {
-            "tag": "#LUUCRGP8Y",
-            "name": "Dracula babak",
-            "townhallLevel": 17,
-            "mapPosition": 21,
-            "attacks": [
-              {
-                "attackerTag": "#LUUCRGP8Y",
-                "defenderTag": "#280800JJV",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 18,
-                "duration": 137
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#280800JJV",
-              "defenderTag": "#LUUCRGP8Y",
-              "stars": 1,
-              "destructionPercentage": 67,
-              "order": 17,
-              "duration": 100
-            }
-          },
-          {
-            "tag": "#8288QGRYG",
-            "name": "گلادیاتور",
-            "townhallLevel": 18,
-            "mapPosition": 4,
-            "attacks": [
-              {
-                "attackerTag": "#8288QGRYG",
-                "defenderTag": "#YJCJ9P898",
-                "stars": 2,
-                "destructionPercentage": 61,
-                "order": 47,
-                "duration": 103
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#2GUV2UYV",
-              "defenderTag": "#8288QGRYG",
-              "stars": 2,
-              "destructionPercentage": 98,
-              "order": 33,
-              "duration": 126
-            }
-          },
-          {
-            "tag": "#Y089CUURL",
-            "name": "HOSSEIN",
-            "townhallLevel": 18,
-            "mapPosition": 9,
-            "attacks": [
-              {
-                "attackerTag": "#Y089CUURL",
-                "defenderTag": "#Q8CUJLJLQ",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 58,
-                "duration": 157
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#Q8CUJLJLQ",
-              "defenderTag": "#Y089CUURL",
-              "stars": 2,
-              "destructionPercentage": 66,
-              "order": 10,
-              "duration": 91
-            }
-          },
-          {
-            "tag": "#PVP20020Y",
-            "name": "amir",
-            "townhallLevel": 16,
-            "mapPosition": 36,
-            "attacks": [
-              {
-                "attackerTag": "#PVP20020Y",
-                "defenderTag": "#LC2VC9RQL",
-                "stars": 1,
-                "destructionPercentage": 76,
-                "order": 27,
-                "duration": 162
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#PLUGY8PPR",
-              "defenderTag": "#PVP20020Y",
-              "stars": 2,
-              "destructionPercentage": 75,
-              "order": 35,
-              "duration": 144
-            }
-          },
-          {
-            "tag": "#8YCRU2C8C",
-            "name": "❄mehrdad❄",
-            "townhallLevel": 16,
-            "mapPosition": 29,
-            "attacks": [
-              {
-                "attackerTag": "#8YCRU2C8C",
-                "defenderTag": "#LCC92LYG",
-                "stars": 1,
-                "destructionPercentage": 89,
-                "order": 51,
-                "duration": 180
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#LC2VC9RQL",
-              "defenderTag": "#8YCRU2C8C",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 48,
-              "duration": 129
-            }
-          },
-          {
-            "tag": "#980LJY89P",
-            "name": "sadegh",
-            "townhallLevel": 18,
-            "mapPosition": 5,
-            "attacks": [
-              {
-                "attackerTag": "#980LJY89P",
-                "defenderTag": "#2GUV2UYV",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 15,
-                "duration": 150
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#8PYPC99QP",
-              "defenderTag": "#980LJY89P",
-              "stars": 1,
-              "destructionPercentage": 66,
-              "order": 52,
-              "duration": 111
-            }
-          },
-          {
-            "tag": "#YJJRLVJG0",
-            "name": "Gladiator,babak",
-            "townhallLevel": 17,
-            "mapPosition": 27,
-            "attacks": [
-              {
-                "attackerTag": "#YJJRLVJG0",
-                "defenderTag": "#CQG8GQVQ",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 22,
-                "duration": 159
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#CQG8GQVQ",
-              "defenderTag": "#YJJRLVJG0",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 36,
-              "duration": 86
-            }
-          },
-          {
-            "tag": "#LVC9VYLLP",
-            "name": "babak",
-            "townhallLevel": 17,
-            "mapPosition": 18,
-            "attacks": [
-              {
-                "attackerTag": "#LVC9VYLLP",
-                "defenderTag": "#QPRUYRJ2L",
-                "stars": 2,
-                "destructionPercentage": 94,
-                "order": 20,
-                "duration": 180
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#QPRUYRJ2L",
-              "defenderTag": "#LVC9VYLLP",
-              "stars": 2,
-              "destructionPercentage": 92,
-              "order": 42,
-              "duration": 142
-            }
-          },
-          {
-            "tag": "#LQV2GUVRR",
-            "name": "ice babak",
-            "townhallLevel": 17,
-            "mapPosition": 20,
-            "attacks": [
-              {
-                "attackerTag": "#LQV2GUVRR",
-                "defenderTag": "#PJLGRYVGC",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 21,
-                "duration": 115
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#PJLGRYVGC",
-              "defenderTag": "#LQV2GUVRR",
-              "stars": 2,
-              "destructionPercentage": 74,
-              "order": 8,
-              "duration": 114
-            }
-          },
-          {
-            "tag": "#JJ08RRY0",
-            "name": "Vampires King",
-            "townhallLevel": 17,
-            "mapPosition": 14,
-            "attacks": [
-              {
-                "attackerTag": "#JJ08RRY0",
-                "defenderTag": "#YUUVVVVVR",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 57,
-                "duration": 123
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#YUUVVVVVR",
-              "defenderTag": "#JJ08RRY0",
-              "stars": 2,
-              "destructionPercentage": 74,
-              "order": 46,
-              "duration": 115
-            }
-          },
-          {
-            "tag": "#8VCGUJQV2",
-            "name": "hadiseh",
-            "townhallLevel": 17,
-            "mapPosition": 22,
-            "attacks": [
-              {
-                "attackerTag": "#8VCGUJQV2",
-                "defenderTag": "#P9GQV9GV",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 26,
-                "duration": 146
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#P9GQV9GV",
-              "defenderTag": "#8VCGUJQV2",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 40,
-              "duration": 125
-            }
-          },
-          {
-            "tag": "#GR22G9JYV",
-            "name": "NASERI",
-            "townhallLevel": 17,
-            "mapPosition": 26,
-            "attacks": [
-              {
-                "attackerTag": "#GR22G9JYV",
-                "defenderTag": "#LY9CLUCV2",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 30,
-                "duration": 156
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#LY9CLUCV2",
-              "defenderTag": "#GR22G9JYV",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 38,
-              "duration": 114
-            }
-          },
-          {
-            "tag": "#V2Y00G0J",
-            "name": "fafi",
-            "townhallLevel": 18,
-            "mapPosition": 1,
-            "attacks": [
-              {
-                "attackerTag": "#V2Y00G0J",
-                "defenderTag": "#29C8YYP29",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 60,
-                "duration": 111
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#GG2P9LY9",
-              "defenderTag": "#V2Y00G0J",
-              "stars": 3,
-              "destructionPercentage": 100,
-              "order": 37,
-              "duration": 162
-            }
-          },
-          {
-            "tag": "#LG80G0PPL",
-            "name": "\"divooone\"",
-            "townhallLevel": 18,
-            "mapPosition": 11,
-            "attacks": [
-              {
-                "attackerTag": "#LG80G0PPL",
-                "defenderTag": "#VQ28P8QJ",
-                "stars": 2,
-                "destructionPercentage": 84,
-                "order": 13,
-                "duration": 134
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#VQ28P8QJ",
-              "defenderTag": "#LG80G0PPL",
-              "stars": 2,
-              "destructionPercentage": 96,
-              "order": 11,
-              "duration": 157
-            }
-          },
-          {
-            "tag": "#LJCCC2PGG",
-            "name": "babak",
-            "townhallLevel": 17,
-            "mapPosition": 24,
-            "attacks": [
-              {
-                "attackerTag": "#LJCCC2PGG",
-                "defenderTag": "#Y9YP8QJL",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 24,
-                "duration": 153
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#Y9YP8QJL",
-              "defenderTag": "#LJCCC2PGG",
-              "stars": 2,
-              "destructionPercentage": 82,
-              "order": 39,
-              "duration": 123
-            }
-          },
-          {
-            "tag": "#J2PPU9QP",
-            "name": "Pourhoosein",
-            "townhallLevel": 17,
-            "mapPosition": 37,
-            "attacks": [
-              {
-                "attackerTag": "#J2PPU9QP",
-                "defenderTag": "#YYYGYCJGU",
-                "stars": 3,
-                "destructionPercentage": 100,
-                "order": 2,
-                "duration": 117
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#YYYGYCJGU",
-              "defenderTag": "#J2PPU9QP",
-              "stars": 2,
-              "destructionPercentage": 74,
-              "order": 29,
-              "duration": 162
-            }
-          },
-          {
-            "tag": "#L2CPCU8VP",
-            "name": "morteza",
-            "townhallLevel": 18,
-            "mapPosition": 7,
-            "attacks": [
-              {
-                "attackerTag": "#L2CPCU8VP",
-                "defenderTag": "#8PYPC99QP",
-                "stars": 1,
-                "destructionPercentage": 65,
-                "order": 49,
-                "duration": 131
-              }
-            ],
-            "opponentAttacks": 1,
-            "bestOpponentAttack": {
-              "attackerTag": "#YJCJ9P898",
-              "defenderTag": "#L2CPCU8VP",
-              "stars": 1,
-              "destructionPercentage": 92,
-              "order": 55,
-              "duration": 133
-            }
-          }
-        ]
-      },
-      "warStartTime": "20261102T203728.000Z",
-      "tag": "#8YVRUJ98U"
     }
   ]
 }
