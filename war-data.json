@@ -3,8 +3,8 @@
   "clanTag": "#C89CVRCP",
   "clanInfo": {},
   "source": "ClashKing",
-  "fetchedAt": "2027-01-02T00:14:36.656Z",
+  "fetchedAt": "2027-01-02T00:41:13.755Z",
   "current": null,
-  "currentError": "CoC-Proxy: fetch failed",
+  "currentError": "HTTP 403 bei der offiziellen CoC-API.",
   "previous": []
 }
